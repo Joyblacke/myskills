@@ -1,0 +1,13 @@
+# Environment / secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Claude Code local config (contains keys, base URLs, model routing)
+.claude/settings.local.json
+
+# OS / IDE noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
